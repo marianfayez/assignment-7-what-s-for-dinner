@@ -1,0 +1,170 @@
+:root {
+  --main-color: #fe4722;
+  --secondary-color: #ff6900;
+}
+
+.text-main {
+  color: var(--main-color);
+}
+.background-main {
+  background-color: var(--main-color);
+}
+body {
+  background-color: #fffcea;
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+/* navbar */
+
+.img-profile {
+  width: 38px;
+  height: 38px;
+  border: solid 2px #ffb86a;
+}
+.bg-icon {
+  color: var(--main-color);
+}
+.navbar-nav .nav-item:hover i,
+.navbar-nav .nav-item:hover p {
+  color: var(--main-color) !important;
+  cursor: pointer;
+}
+.navbar-p {
+  font-size: 14px;
+  color: #7d7292;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-toggler:hover i {
+  color: var(--main-color);
+}
+.navbar .navbar-collapse {
+  border-top: solid 1px #ffedd4;
+  margin-top: 15px;
+}
+
+@media screen and (min-width: 950px) {
+  .navbar .navbar-collapse {
+    border-top: none;
+    margin-top: 0;
+  }
+}
+
+/* main-section */
+/*left-side*/
+
+.span-badge{
+    top: 20px;
+    left: 20px;
+
+}
+.span-badge-2{
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+}
+.span-badge-2 .title{
+  font-size: 14px;
+}
+
+
+
+/*right-side*/
+.right-side .bagde-easy {
+  background-color: #dbfce7;
+  color: #168f48;
+}
+.right-side .bagde-asian {
+  background-color: #dbeafe;
+  color: #2d5ae9;
+}
+.box-icon,
+.list-ingredients {
+  background-color: #fff2d3;
+}
+.box-icon:hover {
+  background-color: #ffd6a7;
+  cursor: pointer;
+}
+.ingredients-scroll {
+  scrollbar-color: #f28c28 #fff1df; 
+  scrollbar-width: thin;
+}
+.alert{
+  border-left: solid 4px #FB2C36;
+}
+
+.alert .content h6{
+  font-size: 15px;
+}
+.alert .content p{
+  font-size: 12px;
+}
+
+/*navs*/
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+  background-color: transparent;
+  border: none;
+  color: var(--main-color);
+  border-bottom: solid 2px var(--main-color);
+}
+.nav-tabs .nav-link:hover {
+  border: none;
+  color: black;
+}
+.nav .nav-link {
+  color: gray;
+  border: none;
+}
+
+/*button*/
+.btn {
+  transition: all 0.1s;
+}
+.btn:hover {
+  transform: scale(1.05);
+  background-image: linear-gradient(to right, #f44700, #e80005);
+}
+
+/*Nutrition*/
+
+.nutrition-box {
+  background-color: #f9fafb;
+}
+.box-icon-nut {
+  background-color: #fff2d3;
+}
+.box-icon-nut-2{
+    background-color: #DBEAFE;
+    color: #155DFC;
+}
+.box-icon-nut-3{
+    background-color: #FEF9C2;
+    color: #D08700;
+}
+.box-icon-nut-4{
+    background-color: #FFE2E2;
+    color: #E7000B;
+}
+
+/* tips */
+.item-tip{
+    background-color: #FFFBEB;
+    border-left: solid 4px #E17100;
+}
+.check-icon {
+    background-color: #E17100;
+}
+
+@media (max-width: 556px) {
+  .main-section .container {
+    width: auto;
+    margin-inline: 1rem;
+  }
+  .nav-item{
+    font-size: 12px;
+  }
+}
